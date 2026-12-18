@@ -1,0 +1,7 @@
+{
+    "description": "Electronic Cats' Arduino core for the WCH CH58x",
+    "name": "framework-arduino-wch58x",
+    "system": "all",
+    "url": "https://github.com/ElectronicCats/arduino-wch58x",
+    "version": "0.2.0"
+}
